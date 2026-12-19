@@ -37,7 +37,17 @@ The gallery has one album per place, such as Galway, Oxford or Chennai. Upload y
 ] },
 ```
 
-A place with photos gets its own photo wall, with a full-screen viewer that you can move through using the arrow keys. Add `home: true` to a photo to show it in the strip on the home page (up to five), and `link: "https://..."` to make its caption a link. A place without photos shows as a small card under "More places". To add a new place, copy a whole place entry and change the text.
+A place with photos gets its own photo wall, with a full-screen viewer that you can move through using the arrow keys. Add `home: true` to a photo to show it in the strip on the home page (up to five), and `link: "https://..."` to make its caption a link. A place without photos shows as a small card under "More places".
+
+### Add photos that do not belong to one place
+
+For conferences, seminars, group meetings, awards and other academic or research moments, use the folder `assets/img/gallery/moments/`. Upload the photos there, then list them under the album **Academic and research moments** in `content.js`. Each photo can carry its own place and date:
+
+```js
+{ src: "assets/img/gallery/moments/raam-2026.jpg", caption: "Chairing the minisymposium at RAAM 2026", where: "IIT Hyderabad", date: "July 2026" },
+```
+
+This album stays hidden until it has at least one photo, then appears in the gallery like the others. To add a new place, copy a whole place entry and change the text.
 
 ### Add a Ph.D. student or a photo of a student
 

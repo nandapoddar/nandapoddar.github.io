@@ -15,8 +15,8 @@
   };
 
   const pubs = D.publications;
-  const albums = D.gallery.filter(a => a.photos && a.photos.length).concat(D.gallery.filter(a => !a.photos || !a.photos.length));
-  const allPhotos = albums.flatMap(a => (a.photos || []).map(p => ({ ...p, place: a.place, when: a.when })));
+  const albums = D.gallery.filter(a => a.photos && a.photos.length).concat(D.gallery.filter(a => (!a.photos || !a.photos.length) && !a.general));
+  const allPhotos = albums.flatMap(a => (a.photos || []).map(p => ({ ...p, place: p.where || a.place, when: p.date || a.when })));
 
   /* ---------- header ---------- */
   const NAV = [
@@ -320,7 +320,7 @@
     document.body.append(lb);
     const img = lb.querySelector("img"), cap = lb.querySelector("figcaption");
     let k = 0, opener = null;
-    const show = j => { k = (j + allPhotos.length) % allPhotos.length; const p = allPhotos[k]; img.src = p.src; img.alt = p.caption; cap.textContent = `${p.caption}. ${p.place}, ${p.when}  (${k + 1} of ${allPhotos.length})`; };
+    const show = j => { k = (j + allPhotos.length) % allPhotos.length; const p = allPhotos[k]; img.src = p.src; img.alt = p.caption; cap.textContent = `${p.caption}. ${[p.place, p.when].filter(Boolean).join(", ")}  (${k + 1} of ${allPhotos.length})`; };
     const close = () => { lb.classList.remove("open"); document.body.style.overflow = ""; if (opener) opener.focus(); };
     document.querySelectorAll("[data-shot]").forEach(b => b.addEventListener("click", () => { opener = b; show(+b.dataset.shot); lb.classList.add("open"); document.body.style.overflow = "hidden"; lb.querySelector(".x").focus(); }));
     lb.querySelector(".x").addEventListener("click", close);

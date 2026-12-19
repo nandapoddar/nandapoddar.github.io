@@ -217,7 +217,7 @@ window.SITE = {
   group: {
     phd: [
       { name: "Ankita Biswas", role: "Ph.D. scholar under my supervision", topic: "", since: "", photo: "assets/img/people/ankita-biswas.jpg", link: "" },
-      { name: "James Dinakaran Narjinary", role: "Ph.D. scholar under my co-supervision", topic: "", since: "", photo: "", link: "https://scholar.google.com/citations?user=tbwYHbQAAAAJ&hl=en" }
+      { name: "James Dinakaran Narjinary", role: "Ph.D. scholar under my co-supervision", topic: "", since: "", photo: "" }
     ],
     ug: [
       { project: "Can Mathematics Predict How a Drug Spreads Through the Body? Modeling Transport and Targeted Uptake", topic: "", students: [{ name: "Sanjana Krishnan A", photo: "assets/img/people/sanjana-krishnan.jpg" }, { name: "Akshithaa V", photo: "assets/img/people/akshithaa-v.jpg" }] },
@@ -227,7 +227,7 @@ window.SITE = {
     collaborators: [
       { name: "Prof. Timothy J. Pedley FRS", inst: "DAMTP, University of Cambridge, UK" },
       { name: "Prof. Ian Griffiths", inst: "Mathematical Institute, University of Oxford, UK" },
-      { name: "Dr. Thomas Salez", inst: "CNRS, Laboratoire Ondes et Matière d'Aquitaine, University of Bordeaux, France", link: "https://scholar.google.com/citations?user=BeT9ZPAAAAAJ&hl=en" },
+      { name: "Dr. Thomas Salez", inst: "CNRS, Laboratoire Ondes et Matière d'Aquitaine, University of Bordeaux, France" },
       { name: "Prof. Guoqian Chen", inst: "Peking University, China" },
       { name: "Dr. Weiquan Jiang", inst: "Macau University of Science and Technology, China" },
       { name: "Dr. Niall Madden", inst: "University of Galway, Ireland" },
@@ -284,6 +284,21 @@ window.SITE = {
       ]
     },
     {
+      place: "London, UK", when: "2025",
+      text: "A research visit to the Department of Mathematics, University College London, with the kind hospitality of Professor Philip Pearce and Dr. Benjamin J. Walker",
+      photos: [
+        { src: "assets/img/gallery/london/london-01-pearce.jpg", caption: "Grateful for the warm welcome of Professor Philip Pearce at the Department of Mathematics, UCL" },
+        { src: "assets/img/gallery/london/london-02-walker.jpg", caption: "With Dr. Benjamin J. Walker at the Department of Mathematics, UCL" },
+        { src: "assets/img/gallery/london/london-03-portico.jpg", caption: "In front of the UCL Portico and the Wilkins Building" },
+        { src: "assets/img/gallery/london/london-04-ucl-sign.jpg", caption: "At UCL, London's Global University" },
+        { src: "assets/img/gallery/london/london-05-ucl-sign-wide.jpg", caption: "A sunny day at University College London" },
+        { src: "assets/img/gallery/london/london-06-ucl-sign-side.jpg", caption: "Grateful for the chance to visit University College London" },
+        { src: "assets/img/gallery/london/london-07-red-brick.jpg", caption: "Among the red-brick buildings of University College London" },
+        { src: "assets/img/gallery/london/london-08-student-centre.jpg", caption: "The UCL Student Centre on Gordon Square" },
+        { src: "assets/img/gallery/london/london-09-euston-road.jpg", caption: "Near University College Hospital on Euston Road" }
+      ]
+    },
+    {
       place: "Galway, Ireland", when: "2024–2025",
       text: "Two years as a Government of Ireland Postdoctoral Fellow at the University of Galway",
       photos: [
@@ -299,13 +314,23 @@ window.SITE = {
         { src: "assets/img/gallery/galway/galway-10-coach.jpg", caption: "Dr. Niall Madden, my mentor, came to meet me when I first arrived in Galway" }
       ]
     },
+    {
+      /* General album for photos that do not belong to one place:
+         conferences, seminars, group meetings, awards and other moments.
+         Upload photos to assets/img/gallery/moments/ and list them below.
+         Each photo can carry its own place and date, for example:
+         { src: "assets/img/gallery/moments/raam-2026.jpg", caption: "Chairing the minisymposium at RAAM 2026", where: "IIT Hyderabad", date: "July 2026" },
+         This album stays hidden until it has at least one photo. */
+      place: "Academic and research moments", when: "", general: true,
+      text: "Conferences, seminars, group meetings and other moments from academic life",
+      photos: []
+    },
     { place: "Chennai, India", when: "2025–present", text: "SRM Institute of Science and Technology", photos: [] },
     { place: "Hyderabad, India", when: "2026", text: "Indian Institute of Technology Hyderabad", photos: [] },
     { place: "Houston, USA", when: "2025", text: "Houston, Texas", photos: [] },
     { place: "Dublin, Ireland", when: "2025", text: "University College Dublin", photos: [] },
     { place: "York, UK", when: "2025", text: "University of York", photos: [] },
     { place: "Manchester, UK", when: "2025", text: "University of Manchester", photos: [] },
-    { place: "London, UK", when: "2025", text: "University College London", photos: [] },
     { place: "Gwalior, India", when: "2025", text: "ABV-Indian Institute of Information Technology and Management", photos: [] },
     { place: "Israel", when: "2023–2024", text: "Ben-Gurion University of the Negev", photos: [] },
     { place: "Coventry, UK", when: "2022", text: "University of Warwick", photos: [] },
