@@ -1,0 +1,1 @@
+Put gallery photos here (JPG or PNG, about 1600 px wide, under 500 KB), then add an entry for each in assets/js/content.js under gallery.

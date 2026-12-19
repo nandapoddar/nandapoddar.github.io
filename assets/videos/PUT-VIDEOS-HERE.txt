@@ -1,0 +1,1 @@
+Put short MP4 videos here (under 50 MB each; use YouTube for longer films), then add an entry for each in assets/js/content.js under videos.
