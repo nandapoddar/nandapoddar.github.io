@@ -313,9 +313,9 @@
     fetch(`https://${P.goatcounter}.goatcounter.com/counter/TOTAL.json`)
       .then(r => r.ok ? r.json() : null)
       .then(j => {
-        if (!j || !j.count) return;
+        if (!j || !j.count || j.count === "0") return;
         const v = foot.querySelector(".visits");
-        v.textContent = `Visitors since December 2026: ${j.count}`;
+        v.textContent = `Visitors: ${j.count}`;
         v.hidden = false;
       })
       .catch(() => {});
