@@ -304,8 +304,22 @@
       <div><h3>${esc(P.title)} ${esc(P.name)}</h3>${G.name ? `<p><a href="group.html">${esc(G.name)}</a>: ${esc(G.subtitle)}</p>` : ""}<p>${esc(P.role)}<br>${esc(P.dept)}<br>${esc(P.inst)}<br>${esc(P.place)}</p></div>
       <div><h3>Contact</h3><ul>${P.emails.map(e => `<li><a href="mailto:${esc(e)}">${esc(e)}</a></li>`).join("")}</ul></div>
       <div><h3>Profiles</h3><ul>${D.links.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join("")}</ul></div>
-      <div class="base"><span>© ${new Date().getFullYear()} ${esc(P.name)}</span><span>Animations are simplified illustrations of the physics.</span></div></div>`;
+      <div class="base"><span>© ${new Date().getFullYear()} ${esc(P.name)}</span><span class="visits" hidden></span><span>Animations are simplified illustrations of the physics.</span></div></div>`;
   main.after(foot);
+
+  /* Public visitor total in the footer. It shows only while "Allow adding visitor counts
+     on your website" is ticked in the GoatCounter settings; untick it to hide the line. */
+  if (P.goatcounter && location.hostname.endsWith("github.io") && window.fetch) {
+    fetch(`https://${P.goatcounter}.goatcounter.com/counter/TOTAL.json`)
+      .then(r => r.ok ? r.json() : null)
+      .then(j => {
+        if (!j || !j.count) return;
+        const v = foot.querySelector(".visits");
+        v.textContent = `Visitors since December 2026: ${j.count}`;
+        v.hidden = false;
+      })
+      .catch(() => {});
+  }
 
   /* ---------- behaviour ---------- */
   const toast = document.createElement("div"); toast.className = "toast"; toast.setAttribute("role", "status"); document.body.append(toast);
