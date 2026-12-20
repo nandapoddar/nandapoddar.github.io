@@ -251,6 +251,19 @@ window.SITE = {
   /* photos appear first, in the order written here.                    */
   gallery: [
     {
+      place: "Hyderabad, India", when: "July 2026",
+      text: "RAAM 2026, the 4th International Conference on Recent Advances in Applied Mathematics at IIT Hyderabad, where I was glad to give an invited talk and to organise a minisymposium on reactive transport in complex flows",
+      photos: [
+        { src: "assets/img/gallery/hyderabad/hyderabad-01-raam-banner.jpg", caption: "At RAAM 2026, the 4th International Conference on Recent Advances in Applied Mathematics" },
+        { src: "assets/img/gallery/hyderabad/hyderabad-02-talk.jpg", caption: "Presenting my invited talk at RAAM 2026" },
+        { src: "assets/img/gallery/hyderabad/hyderabad-03-opening.jpg", caption: "The opening session of RAAM 2026" },
+        { src: "assets/img/gallery/hyderabad/hyderabad-04-colleague.jpg", caption: "With a colleague at RAAM 2026" },
+        { src: "assets/img/gallery/hyderabad/hyderabad-05-group.jpg", caption: "With fellow mathematicians at RAAM 2026" },
+        { src: "assets/img/gallery/hyderabad/hyderabad-06-group-selfie.jpg", caption: "With friends and colleagues at RAAM 2026" },
+        { src: "assets/img/gallery/hyderabad/hyderabad-07-iith-night.jpg", caption: "An evening at the I \u2665 IITH sign on the IIT Hyderabad campus" }
+      ]
+    },
+    {
       place: "Cambridge, UK", when: "2025",
       text: "A research visit to DAMTP, University of Cambridge, made memorable by the kindness of everyone I met",
       photos: [
@@ -322,14 +335,13 @@ window.SITE = {
          conferences, seminars, group meetings, awards and other moments.
          Upload photos to assets/img/gallery/moments/ and list them below.
          Each photo can carry its own place and date, for example:
-         { src: "assets/img/gallery/moments/raam-2026.jpg", caption: "Chairing the minisymposium at RAAM 2026", where: "IIT Hyderabad", date: "July 2026" },
+         { src: "assets/img/gallery/moments/raam-2026.jpg", caption: "Speaking at a workshop", where: "Chennai", date: "March 2027" },
          This album stays hidden until it has at least one photo. */
       place: "Academic and research moments", when: "", general: true,
       text: "Conferences, seminars, group meetings and other moments from academic life",
       photos: []
     },
     { place: "Chennai, India", when: "2025–present", text: "SRM Institute of Science and Technology", photos: [] },
-    { place: "Hyderabad, India", when: "2026", text: "Indian Institute of Technology Hyderabad", photos: [] },
     { place: "Houston, USA", when: "2025", text: "Houston, Texas", photos: [] },
     { place: "Dublin, Ireland", when: "2025", text: "University College Dublin", photos: [] },
     { place: "York, UK", when: "2025", text: "University of York", photos: [] },

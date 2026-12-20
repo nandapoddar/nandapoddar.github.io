@@ -44,7 +44,7 @@ A place with photos gets its own photo wall, with a full-screen viewer that you 
 For conferences, seminars, group meetings, awards and other academic or research moments, use the folder `assets/img/gallery/moments/`. Upload the photos there, then list them under the album **Academic and research moments** in `content.js`. Each photo can carry its own place and date:
 
 ```js
-{ src: "assets/img/gallery/moments/raam-2026.jpg", caption: "Chairing the minisymposium at RAAM 2026", where: "IIT Hyderabad", date: "July 2026" },
+{ src: "assets/img/gallery/moments/raam-2026.jpg", caption: "Speaking at a workshop", where: "Chennai", date: "March 2027" },
 ```
 
 This album stays hidden until it has at least one photo, then appears in the gallery like the others. To add a new place, copy a whole place entry and change the text.
