@@ -35,10 +35,10 @@ window.SITE = {
     cv: "",
     tagline: "I study how solutes, particles and microorganisms are carried, spread out and taken up by the flows around them.",
     group: {
-      name: "Poddar Group",
-      subtitle: "Transport, Active Matter and Instability in Complex Flows",
+      name: "Poddar Complex Flows Group",
+      subtitle: "Transport, Active Matter and Instability",
       topics: "Solute dispersion, particle transport, microswimmers and gravity currents",
-      intro: "The Poddar Group studies how things move, spread and change inside flowing fluids. We follow dissolved substances and drugs as they disperse and react, particles and microplastics as they settle, tumble and are caught at walls, and microswimmers as they steer through shear, and we ask how gravity currents spread and why their fronts break into fingers. We combine exact and asymptotic analysis with careful computation and physics-informed machine learning, in the hope that the mathematics we build is useful for environmental and biomedical problems."
+      intro: "The Poddar Complex Flows Group studies how things move, spread and change inside flowing fluids. We follow dissolved substances and drugs as they disperse and react, particles and microplastics as they settle, tumble and are caught at walls, and microswimmers as they steer through shear, and we ask how gravity currents spread and why their fronts break into fingers. We combine exact and asymptotic analysis with careful computation and physics-informed machine learning, in the hope that the mathematics we build is useful for environmental and biomedical problems."
     },
     visiting: [
       "Visiting Faculty, School of Mechanics and Engineering Science, Peking University, Beijing, China",
@@ -54,7 +54,7 @@ window.SITE = {
       "I am an applied mathematician working in fluid mechanics, and most of my research asks a simple question in many different settings: when something is released into a moving fluid, where does it go, how quickly does it spread, and how much of it survives the journey? The ‘something’ may be a dissolved drug in a narrowed artery, a pollutant in a wetland, a settling grain of sediment, a swimming alga or an elongated piece of microplastic tumbling towards a filter.",
       "My doctoral work at Cooch Behar Panchanan Barma University, completed in January 2023, dealt with Taylor dispersion and reactive solute transport in channels and tubes. Since then the work has grown through research positions at the University of Warwick, Tsinghua University, Ben-Gurion University of the Negev and the University of Galway, where I held a Government of Ireland Postdoctoral Fellowship, and through visits to Cambridge, Oxford, Manchester, York and UCL. Today it takes in non-Gaussian dispersion in stenosed viscoplastic flows, transport between sorptive and retentive walls, settling particles in turbulent open channels, gyrotactic swimmers that switch between straight and helical swimming, elongated particles that vault and pin at permeable walls, and lubricated gravity currents of power-law fluids.",
       "I like to look at each problem from more than one side, so I pair classical multiscale, moment and similarity methods with careful numerics on layer-adapted meshes, finite-volume and finite-element schemes, stochastic Lagrangian simulation and, more recently, physics-informed neural networks. Since December 2025 I have been a Research Assistant Professor at SRM Institute of Science and Technology in Chennai, and I hold visiting appointments at Peking University, at Macau University of Science and Technology and with CNRS in France. I also serve as an Editor of The European Physical Journal Plus.",
-      "I lead the Poddar Group, which works on transport, active matter and instability in complex flows. My aim is to build a friendly and ambitious group whose mathematics speaks directly to environmental monitoring and biomedical engineering, and I am always glad to hear from students and colleagues who share that curiosity."
+      "I lead the Poddar Complex Flows Group, which works on transport, active matter and instability in fluid flows. My aim is to build a friendly and ambitious group whose mathematics speaks directly to environmental monitoring and biomedical engineering, and I am always glad to hear from students and colleagues who share that curiosity."
     ]
   },
 
