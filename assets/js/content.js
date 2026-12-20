@@ -220,11 +220,11 @@ window.SITE = {
   group: {
     phd: [
       { name: "Ankita Biswas", role: "Ph.D. scholar under my supervision", topic: "", since: "", photo: "assets/img/people/ankita-biswas.jpg", link: "" },
-      { name: "James Dinakaran Narjinary", role: "Ph.D. scholar under my co-supervision", topic: "", since: "", photo: "" }
+      { name: "James Dinakaran Narjinary", role: "Ph.D. scholar under my co-supervision", topic: "", since: "", photo: "assets/img/people/james-narjinary.jpg" }
     ],
     ug: [
       { project: "Can Mathematics Predict How a Drug Spreads Through the Body? Modeling Transport and Targeted Uptake", topic: "", students: [{ name: "Sanjana Krishnan A", photo: "assets/img/people/sanjana-krishnan.jpg" }, { name: "Akshithaa V", photo: "assets/img/people/akshithaa-v.jpg" }] },
-      { project: "Life in Motion: Exploring the Dynamics of Cells and Microswimmers in Flows", topic: "", students: [{ name: "Pranjal Biswas", photo: "assets/img/people/pranjal-biswas.jpg" }, { name: "K. P. Madhu Bala", photo: "" }] }
+      { project: "Life in Motion: Exploring the Dynamics of Cells and Microswimmers in Flows", topic: "", students: [{ name: "Pranjal Biswas", photo: "assets/img/people/pranjal-biswas.jpg" }, { name: "K. P. Madhu Bala", photo: "assets/img/people/madhu-bala.jpg" }] }
     ],
     alumni: [],
     collaborators: [
