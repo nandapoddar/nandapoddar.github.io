@@ -19,6 +19,9 @@ window.SITE = {
 
   /* ---------------------------------------------------------------- */
   profile: {
+    // Private visitor counter. After signing up at goatcounter.com, write your code here,
+    // for example  goatcounter: "nandapoddar",  and the counter starts on every page.
+    goatcounter: "",
     name: "Nanda Poddar",
     title: "Dr.",
     role: "Research Assistant Professor",

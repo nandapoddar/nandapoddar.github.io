@@ -4,6 +4,12 @@
    ===================================================================== */
 (function () {
   const D = window.SITE, P = D.profile, G = P.group || { name: "", subtitle: "", topics: "", intro: "" };
+  if (P.goatcounter && location.hostname.endsWith("github.io")) {
+    const gc = document.createElement("script");
+    gc.async = true; gc.src = "https://gc.zgo.at/count.js";
+    gc.setAttribute("data-goatcounter", `https://${P.goatcounter}.goatcounter.com/count`);
+    document.head.appendChild(gc);
+  }
   const page = document.body.dataset.page || "home";
   const $ = s => document.querySelector(s);
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
